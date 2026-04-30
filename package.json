@@ -1,0 +1,15 @@
+{
+  "name": "gjuha",
+  "version": "1.0.0",
+  "description": "Platformë mësimi gjuhësh - Shqip në Anglisht",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "better-sqlite3": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
